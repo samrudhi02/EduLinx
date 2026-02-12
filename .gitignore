@@ -1,0 +1,34 @@
+# Node.js
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# Expo
+.expo/
+dist/
+web-build/
+
+# IDE/Editor
+.vscode/
+.trae/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Vercel
+.vercel/
+
+# Mobile specific (if not handled by mobile/.gitignore)
+mobile/node_modules/
+mobile/.expo/
+
+# Frontend specific (if not handled by frontend/.gitignore)
+frontend/node_modules/
+frontend/dist/
+frontend/.expo/
